@@ -4,14 +4,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
 | [0766-toeplitz-matrix](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 | [1991-find-the-middle-index-in-array](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
 | [0766-toeplitz-matrix](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1991-find-the-middle-index-in-array](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
