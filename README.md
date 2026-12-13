@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0206-reverse-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Hash Table
 |  |
 | ------- |
