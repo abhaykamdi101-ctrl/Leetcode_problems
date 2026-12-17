@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0203-remove-linked-list-elements](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0206-reverse-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Recursion
 |  |
