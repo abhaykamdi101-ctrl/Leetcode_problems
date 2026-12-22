@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0766-toeplitz-matrix](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 | [1991-find-the-middle-index-in-array](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 ## Matrix
@@ -62,8 +63,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
