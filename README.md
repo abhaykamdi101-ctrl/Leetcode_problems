@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
+| [3894-traffic-signal-color](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0020-valid-parentheses) |
+| [3894-traffic-signal-color](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
