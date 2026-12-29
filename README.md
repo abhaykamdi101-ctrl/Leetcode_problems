@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0766-toeplitz-matrix](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 | [1991-find-the-middle-index-in-array](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0048-rotate-image) |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
 | [3894-traffic-signal-color](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -89,4 +92,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/abhaykamdi101-ctrl/Leetcode_problems/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
